@@ -138,7 +138,7 @@ const pieces = [
     name: "Vintage 1950s Tallboy Dresser in Kindling Brown by Gluck Bros. Inc.",
     era: "1950s · Wood",
     category: "storage",
-    price: "$250",
+    price: "$195",
     status: "available",
     featured: false,
     instagramUrl: "https://www.instagram.com/taaffevintage/",
