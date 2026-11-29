@@ -74,6 +74,26 @@
 
 const pieces = [
   {
+    name: "Unique Mid Century Double Goosehead Desk Lamp with Cone Shades",
+    era: "1960s · Metal",
+    category: "lighting-decor",
+    price: "$75",
+    status: "available",
+    featured: false,
+    instagramUrl: "https://www.instagram.com/taaffevintage/",
+    image: "firelamp.jpg"
+  },
+  {
+    name: "Vintage 1970s Lane Staccato Brutalist Side Tables Nightstands Pair",
+    era: "1970s · Walnut",
+    category: "tables",
+    price: "$1850",
+    status: "available",
+    featured: false,
+    instagramUrl: "https://www.instagram.com/taaffevintage/",
+    image: "brutsidetables.jpg"
+  },
+  {
     name: "Vintage 1970s Mid Century MCM Lane Staccato “Brutalist” Oak 9-drawer Dresser",
     era: "1970s · Oak",
     category: "storage",
