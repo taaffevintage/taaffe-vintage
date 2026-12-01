@@ -506,7 +506,8 @@ const pieces = [
     era: "Vintage · Solid Wood",
     category: "storage",
     price: "$895",
-    status: "available",
+    status: "sold",
+    soldDate: "2026-12-01",
     featured: false,
     instagramUrl: "https://www.instagram.com/p/DXpYalNm1el/?igsh=aHBjbndmM3o4enJu",
     image: "reclaimed-bookcase.jpg"
