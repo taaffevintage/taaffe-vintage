@@ -495,8 +495,8 @@ const pieces = [
     era: "1970s · Chrome",
     category: "storage",
     price: "$575",
-    oldPrice: "$795",
-    status: "drop",
+    status: "sold",
+    soldDate: "2026-12-01",
     featured: false,
     instagramUrl: "https://www.instagram.com/p/C769jQDJi_T/?utm_source=ig_web_copy_link&igsh=NTc4MTIwNjQ2YQ==",
     image: "romeorega-etagere.jpg"
