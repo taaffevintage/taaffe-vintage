@@ -139,7 +139,8 @@ const pieces = [
     era: "1950s · Wood",
     category: "storage",
     price: "$195",
-    status: "available",
+    status: "sold",
+    soldDate: "2026-12-02",
     featured: false,
     instagramUrl: "https://www.instagram.com/taaffevintage/",
     image: "DixieBelleDresser.jpg"
