@@ -90,7 +90,7 @@ const pieces = [
     price: "$1850",
     status: "available",
     featured: false,
-    instagramUrl: "https://www.instagram.com/taaffevintage/",
+    instagramUrl: "https://www.instagram.com/p/DdrqRtemyAe/?utm_source=ig_web_copy_link&evlk=MzRlODBiNWFlZA==&avpt=MzRlODBiNWFlZA==",
     image: "brutsidetables.jpg"
   },
   {
@@ -100,7 +100,7 @@ const pieces = [
     price: "$2295",
     status: "available",
     featured: false,
-    instagramUrl: "https://www.instagram.com/taaffevintage/",
+    instagramUrl: "https://www.instagram.com/p/DgbHMpBG4Os/?utm_source=ig_web_copy_link&avpt=MzRlODBiNWFlZA==",
     image: "oakbrutalist.jpg"
   },
   {
@@ -110,7 +110,7 @@ const pieces = [
     price: "$195",
     status: "available",
     featured: false,
-    instagramUrl: "https://www.instagram.com/taaffevintage/",
+    instagramUrl: "https://www.instagram.com/p/DgfsMOnG6Fd/?utm_source=ig_web_copy_link&evlk=MzRlODBiNWFlZA==&avpt=MzRlODBiNWFlZA==/",
     image: "globelamp.jpg"
   },
   {
