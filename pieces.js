@@ -156,10 +156,10 @@ const pieces = [
     image: "SquiggleLamps.jpg"
   },
   {
-    name: "Vintage Late 20th Century Brutalist Solid Oak Side Table",
+    name: "Vintage Postmodern 1980s Brutalist Solid Oak Side Table",
     era: "1980s · Oak",
     category: "tables",
-    price: "$125",
+    price: "$95",
     status: "available",
     featured: false,
     instagramUrl: "https://www.instagram.com/taaffevintage/",
