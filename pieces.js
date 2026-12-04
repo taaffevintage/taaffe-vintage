@@ -266,7 +266,7 @@ const pieces = [
     category: "storage",
     oldPrice: "$850",
     price: "$695",
-    status: "available",
+    status: "drop",
     featured: false,
     instagramUrl: "https://www.instagram.com/p/DeSiVrMG91i/?utm_source=ig_web_copy_link&srtk=MzRlODBiNWFlZA==",
     image: "Rockford.jpg"
@@ -287,7 +287,7 @@ const pieces = [
     category: "seating",
     oldPrice: "$1500",
     price: "$1350",
-    status: "available",
+    status: "drop",
     featured: false,
     instagramUrl: "https://www.instagram.com/p/DeuUn71m97i/?utm_source=ig_web_copy_link&srtk=MzRlODBiNWFlZA==",
     image: "BacklessStools.jpg"
@@ -298,7 +298,7 @@ const pieces = [
     category: "storage",
     oldPrice: "$1650",
     price: "$1500",
-    status: "available",
+    status: "drop",
     featured: true,
     instagramUrl: "https://www.instagram.com/p/DeQHUY4m3aG/?utm_source=ig_web_copy_link&rpxt=MzRlODBiNWFlZA==&srtk=MzRlODBiNWFlZA==",
     image: "Sculptra.jpg"
@@ -341,7 +341,7 @@ const pieces = [
     category: "tables",
     oldPrice: "$1250",
     price: "$950",
-    status: "available",
+    status: "drop",
     featured: false,
     instagramUrl: "https://www.instagram.com/p/DcUGqcwmwXk/?utm_source=ig_web_copy_link&igsi=MzRlODBiNWFlZA==",
     image: "ConantTable.jpg"
