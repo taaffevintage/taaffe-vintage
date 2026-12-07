@@ -457,7 +457,8 @@ const pieces = [
     era: "1960s · Iron",
     category: "lighting-decor",
     price: "$795",
-    status: "available",
+    status: "sold",
+    soldDate: "2026-12-06",
     featured: false,
     instagramUrl: "https://www.instagram.com/p/C5vuAy0AXEO/?utm_source=ig_web_copy_link&igsh=NTc4MTIwNjQ2YQ==",
     image: "bertoia-decor.jpg"
