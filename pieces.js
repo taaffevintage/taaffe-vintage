@@ -80,7 +80,7 @@ const pieces = [
     price: "$75",
     status: "available",
     featured: false,
-    instagramUrl: "https://www.instagram.com/taaffevintage/",
+    instagramUrl: "https://www.instagram.com/p/Dgp-N52m7Y_/?utm_source=ig_web_copy_link&lqvp=MzRlODBiNWFlZA==&avpt=MzRlODBiNWFlZA==",
     image: "firelamp.jpg"
   },
   {
@@ -120,7 +120,7 @@ const pieces = [
     price: "$35",
     status: "available",
     featured: false,
-    instagramUrl: "https://www.instagram.com/taaffevintage/",
+    instagramUrl: "https://www.instagram.com/p/Dgsn70zkSgE/?utm_source=ig_web_copy_link&cnvx=MzRlODBiNWFlZA==&avpt=MzRlODBiNWFlZA==",
     image: "icebucket.jpg"
   },
   {
