@@ -464,6 +464,26 @@ const pieces = [
     image: "bertoia-decor.jpg"
   },
   {
+    name: "Vintage 1980s Postmodern Lamp With Decorative Metal Spheres",
+    era: "1900s · Metal",
+    category: "lighting-decor",
+    price: "$35",
+    status: "available",
+    featured: false,
+    instagramUrl: "https://www.instagram.com/taaffevintage/",
+    image: "greenballlamp.jpg"
+  },
+  {
+    name: "Vintage Burlwood/Fruitwood Coffee Table",
+    era: "1900s · Burlwood",
+    category: "tables",
+    price: "$350",
+    status: "available",
+    featured: false,
+    instagramUrl: "https://www.instagram.com/taaffevintage/",
+    image: "burlwoodcoffeetable.jpg"
+  },
+  {
     name: "Early 1900s 20th Century Depression Era Wooden Dining Table",
     era: "1900s · Tiger Oak",
     category: "tables",
