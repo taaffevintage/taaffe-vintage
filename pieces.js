@@ -88,7 +88,8 @@ const pieces = [
     era: "1970s · Walnut",
     category: "tables",
     price: "$1850",
-    status: "available",
+    status: "sold",
+    soldDate: "2026-12-11",
     featured: false,
     instagramUrl: "https://www.instagram.com/p/DdrqRtemyAe/?utm_source=ig_web_copy_link&evlk=MzRlODBiNWFlZA==&avpt=MzRlODBiNWFlZA==",
     image: "brutsidetables.jpg"
@@ -98,7 +99,8 @@ const pieces = [
     era: "1970s · Oak",
     category: "storage",
     price: "$2295",
-    status: "available",
+    status: "sold",
+    soldDate: "2026-12-11",
     featured: false,
     instagramUrl: "https://www.instagram.com/p/DgbHMpBG4Os/?utm_source=ig_web_copy_link&avpt=MzRlODBiNWFlZA==",
     image: "oakbrutalist.jpg"
