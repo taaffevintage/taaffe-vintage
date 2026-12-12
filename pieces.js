@@ -111,7 +111,7 @@ const pieces = [
     category: "lighting-decor",
     price: "$195",
     status: "available",
-    featured: false,
+    featured: true,
     instagramUrl: "https://www.instagram.com/p/DgfsMOnG6Fd/?utm_source=ig_web_copy_link&evlk=MzRlODBiNWFlZA==&avpt=MzRlODBiNWFlZA==/",
     image: "globelamp.jpg"
   },
@@ -385,8 +385,9 @@ const pieces = [
     era: "1950s · Walnut",
     category: "storage",
     price: "$1095",
-    status: "available",
-    featured: true,
+    status: "sold",
+    soldDate: "2026-12-12",
+    featured: false,
     instagramUrl: "https://www.instagram.com/p/DbbD4fkEV95/?utm_source=ig_web_copy_link&igsh=MzRlODBiNWFlZA==",
     image: "AoMDesk.jpg"
   },
