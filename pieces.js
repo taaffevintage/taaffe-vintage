@@ -278,7 +278,8 @@ const pieces = [
     era: "1970s · Teak",
     category: "storage",
     price: "$1250",
-    status: "available",
+    status: "sold",
+    soldDate: "2026-12-11",
     featured: false,
     instagramUrl: "https://www.instagram.com/p/De2TPOiG_qY/?utm_source=ig_web_copy_link&dlrf=MzRlODBiNWFlZA==&srtk=MzRlODBiNWFlZA==",
     image: "Fresco.jpg"
