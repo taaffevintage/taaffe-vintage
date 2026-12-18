@@ -288,9 +288,9 @@ const pieces = [
     name: "Modernist Cal-Style Chrome Counter Height Bar Stools With Velvet Green Seats",
     era: "1970s · Velvet",
     category: "seating",
-    oldPrice: "$1500",
     price: "$1350",
-    status: "drop",
+    status: "sold",
+    soldDate: "2026-12-18",
     featured: false,
     instagramUrl: "https://www.instagram.com/p/DeuUn71m97i/?utm_source=ig_web_copy_link&srtk=MzRlODBiNWFlZA==",
     image: "BacklessStools.jpg"
