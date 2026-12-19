@@ -428,8 +428,8 @@ const pieces = [
     era: "1970s · Mahogany",
     category: "tables",
     price: "$195",
-    oldPrice: "$295",
-    status: "drop",
+    status: "sold",
+    soldDate: "2026-12-19",
     featured: false,
     instagramUrl: "https://www.instagram.com/p/DY7SgGIG9F5/?utm_source=ig_web_copy_link&igsh=MzRlODBiNWFlZA==",
     image: "clawfoot-table.jpg"
