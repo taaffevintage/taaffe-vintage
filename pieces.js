@@ -74,6 +74,16 @@
 
 const pieces = [
   {
+    name: "Vintage 1970s Tulip Style Mid Century Modern Chrome Swivel Bar Stools by Contempo Furniture",
+    era: "1970s · Chrome",
+    category: "seating",
+    price: "$525",
+    status: "available",
+    featured: false,
+    instagramUrl: "https://www.instagram.com/p/DhjNgo7m0bE/?utm_source=ig_web_copy_link&cnvx=MzRlODBiNWFlZA==&avpt=MzRlODBiNWFlZA==",
+    image: "greenbarstools.jpg"
+  },
+  {
     name: "Unique Mid Century Double Goosehead Desk Lamp with Cone Shades",
     era: "1960s · Metal",
     category: "lighting-decor",
